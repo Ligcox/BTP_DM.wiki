@@ -86,4 +86,5 @@ CMD版本的BCPViewer仅仅是对关键数据的刷新显示，并不对数据�
 【图片】
 
 ## BCPViewer 桌面版
-BCPViewer 桌面版是一个基于matplotlib的图形化工具，
+BCPViewer 桌面版是一个基于matplotlib的图形化工具，能够对关键的历史决策数据进行曲线绘制。目前实现的功能比较简单。
+【图片】
