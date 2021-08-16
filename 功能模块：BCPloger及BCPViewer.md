@@ -9,7 +9,7 @@ BCPloger及BCPViewer是两个相互配合、相互依赖的模块，BCPloger主�
 ### 动机
 记录BTPDM的主函数运行时间对调节参数，特别是调整下位机云台对于上位机相应速度至关重要。以摄像头的主要自瞄任务为例，正常的方式是：
 
-```
+```python
 def run(self):
     while True:
         # 获取该loop的运行开始时间
@@ -34,13 +34,13 @@ def run(self):
 
 ### 使用AOP改写
 首先在`utils.py`中实例化BCPlogger对象。在`utils.py`中初始化对象的目的是使得loger变成一个 _类似_ 于全局变量的对象。`utils.py`中主要定义了程序中通用的一些功能模块和第三方包，一般在其他模块使用时会引入`utils.py`，进而可以使用`utils.py`中定义的函数和对象。
-```
+```python
 from BCPloger import BCPloger
 loger = BCPloger()
 ```
 
 在`BCPloger.py`中实现了`MainFPSLoger`方法，该该方法本质上是对传统的计数函数的一种改写，调用 _某个函数_ 时，函数对象会首先被传入`MainFPSLoger`方法，并在`wrapper`方法的内部去调用这个函数，非功能的计时部分被包含在了`MainFPSLoger`方法中。可以看到，程序块在本质上并没有什么不同。
-```
+```python
 def MainFPSLoger(self, func):
     def wrapper(*args, **kwargs):
         res = func(*args, **kwargs)
@@ -50,7 +50,7 @@ def MainFPSLoger(self, func):
 ```
 
 之后改写我们的`run`方法。将功能需求全部打包进入`main_task`方法，并在`run`中通过一个死循环不断调用这个方法。`main_task`方法中使用了`loger.MainFPSLoger`装饰，loger对象在`utils.py`中实例化，通过这样的方式将`main_task`方法传入`MainFPSLoger`进行修饰实现了对关键数据的监控。
-```
+```python
 def run(self):
     while True:
         self.main_task()
