@@ -36,12 +36,11 @@
 # Roadmap
 
 # 写给未来BTPDM的开发者
-2021赛季
+2021赛季转瞬即逝，
 
 # 贡献者
-BTPDM架构设计：@Li
-BTPDM核心逻辑编写：@Ligcox
-BTPDM能量机关测试：@Harry
+BTPDM架构设计：@Li  
+BTPDM核心逻辑编写：@Ligcox  
+BTPDM能量机关测试：@harry2002731  
 
-# 致谢
-在RoboMaster2021和BTPDM设计和编写中参考了大量的
+在RoboMaster2021备赛过程和BTPDM设计和编写中参考了大量的开源项目，有大量的参赛队伍与我们进行交流和沟通，囿于篇幅和精力有限，再次不再将他们一一列出。同时感谢疫情压力下RoboMaster的主办参赛的
