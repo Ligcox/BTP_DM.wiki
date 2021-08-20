@@ -3,7 +3,7 @@ BCPloger及BCPViewer是两个相互配合、相互依赖的模块，BCPloger主�
 
 # 面向切面的编程和BCPloger
 ## BCPloger的切面概述
-[面向切面编程](https://en.wikipedia.org/wiki/Aspect-oriented_programming)（Aspect Oriented Programming，AOP），通过预编译方式和运行期间动态代理实现程序功能的统一维护的一种技术。AOP旨在通过允许横切关注点的分离来增加模块化。它通过向现有代码添加额外行为而不修改代码本身来实现这一点，而是通过“切面”规范单独指定修改了哪些代码。在BTPDM中，AOP的思想主要体现为各个关键方法的 _装饰器_ ，包含在BCPloger及BCPViewer中,使得核心任务逻辑与肺功能业务逻辑相剥离。
+[面向切面编程](https://en.wikipedia.org/wiki/Aspect-oriented_programming)（Aspect Oriented Programming，AOP），通过预编译方式和运行期间动态代理实现程序功能的统一维护的一种技术。AOP旨在通过允许横切关注点的分离来增加模块化。它通过向现有代码添加额外行为而不修改代码本身来实现这一点，而是通过“切面”规范单独指定修改了哪些代码。在BTPDM中，AOP的思想主要体现为各个关键方法的 _装饰器_ ，包含在BCPloger及BCPViewer中,使得核心任务逻辑与非功能业务逻辑相剥离。
 
 ## 从记录FPS开始
 ### 动机
