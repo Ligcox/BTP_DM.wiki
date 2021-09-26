@@ -39,7 +39,7 @@ from BCPloger import BCPloger
 loger = BCPloger()
 ```
 
-在`BCPloger.py`中实现了`MainFPSLoger`方法，该该方法本质上是对传统的计数函数的一种改写，调用 _某个函数_ 时，函数对象会首先被传入`MainFPSLoger`方法，并在`wrapper`方法的内部去调用这个函数，非功能的计时部分被包含在了`MainFPSLoger`方法中。可以看到，程序块在本质上并没有什么不同。
+在`BCPloger.py`中实现了`MainFPSLoger`方法，该方法本质上是对传统的计数函数的一种改写，调用 _某个函数_ 时，函数对象会首先被传入`MainFPSLoger`方法，并在`wrapper`方法的内部去调用这个函数，非功能的计时部分被包含在了`MainFPSLoger`方法中。可以看到，程序块在本质上并没有什么不同。
 ```python
 def MainFPSLoger(self, func):
     def wrapper(*args, **kwargs):
